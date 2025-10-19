@@ -94,3 +94,6 @@ pyplot.plot([x for x in range(1, inv_yhat.shape[0]+1)], inv_yhat, linestyle='-',
 pyplot.plot([x for x in range(1, inv_y.shape[0]+1)], inv_y, linestyle='-', color='blue', label='actual mode')
 pyplot.legend(loc=1, prop={'size': 12})
 pyplot.show()
+
+
+#revise
